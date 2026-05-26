@@ -1,0 +1,22 @@
+services:
+  app:
+    build: .
+    ports:
+      - "${PORT:-8080}:80"
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_started
+
+  backend:
+    build: backend
+    env_file:
+      - backend/.env
+    environment:
+      - DATABASE_URL=${DATABASE_URL:-sqlite:///./data/portfolio.db}
+    volumes:
+      - backend-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  backend-data:

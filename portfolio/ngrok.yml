@@ -1,0 +1,7 @@
+version: "3"
+agent:
+  authtoken: ${NGROK_AUTH_TOKEN}
+tunnels:
+  portfolio:
+    proto: http
+    addr: 8080

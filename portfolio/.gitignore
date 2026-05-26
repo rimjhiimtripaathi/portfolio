@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.local
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.db
+alembic/versions/*.pyc

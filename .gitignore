@@ -1,0 +1,14 @@
+# Temp directories
+CUsers*/
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
