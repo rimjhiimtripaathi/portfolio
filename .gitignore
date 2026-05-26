@@ -1,14 +1,24 @@
-# Temp directories
+node_modules/
+dist/
+.env
+*.local
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.db
+alembic/versions/*.pyc
+
+# Temp / OS
 CUsers*/
 tmp/
 temp/
-
-# OS files
-.DS_Store
 Thumbs.db
-
-# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# Ghost folder (empty, locked)
+portfolio/

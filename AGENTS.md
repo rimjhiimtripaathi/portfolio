@@ -45,7 +45,7 @@ Personal portfolio for **rimjhiimtripaathi** — showcases GitHub projects, blog
 
 ## See Also
 
-- `portfolio/DEPLOYMENT.md` — comprehensive production deployment guide
+- `DEPLOYMENT.md` — comprehensive production deployment guide
 
 ## Conventions
 
@@ -55,6 +55,6 @@ Personal portfolio for **rimjhiimtripaathi** — showcases GitHub projects, blog
 - **Context:** `src/context/`, PascalCase filenames
 - **Blog posts:** Stored in database via FastAPI CRUD API (`/api/blog`)
 - **Backend:** `backend/` — FastAPI (Python), SQLAlchemy + Alembic, SQLite (dev) / PostgreSQL (prod)
-- **Decisions:** `portfolio/decisions/` — ADR files (architecture decision records)
+- **Decisions:** `decisions/` — ADR files (architecture decision records)
 - **No comments** in code unless necessary
 - **Dark mode:** Tailwind `dark:` class, managed by `ThemeContext`
